@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Main Menu</title>
+  <link rel="stylesheet" href="./Assets/Style/myPokemon.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&family=Press+Start+2P&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="./Tournament.html">Tournament</a></li>
+      <li><a href="./Gym.html">Gym</a></li>
+      <li><a href="./myPokemons.html">My Pokémons</a></li>
+      <li><a href="./FindPokemon.html">Find Pokémon</a></li>
+    </ul>
+  </nav>
+
+  <div id="pokemonList"></div>
+
+  <div id="statModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3 id="modalName"></h3>
+      <p>Remaining Stat Points: <span id="remainingPoints">0</span></p>
+
+      <div class="stat-row">
+        <span>Defense:</span>
+        <button onclick="decrease('defense')">−</button>
+        <span id="modalDefense"></span>
+        <button onclick="increase('defense')">+</button>
+      </div>
+      <div class="stat-row">
+        <span>Attack:</span>
+        <button style="margin-left: 16px;" onclick="decrease('attack')">−</button>
+        <span id="modalAttack"></span>
+        <button onclick="increase('attack')">+</button>
+      </div>
+      <div class="stat-row">
+        <span>Speed:</span>
+        <button style="margin-left: 32px;" onclick="decrease('speed')">−</button>
+        <span id="modalSpeed"></span>
+        <button onclick="increase('speed')">+</button>
+      </div>
+
+      <button class="submit-btn" onclick="sendStats()">Apply & Send</button>
+    </div>
+  </div>
+
+
+
+
+
+
+  <script src="./Assets/JS/myPokemon.js"></script>
+</body>
+
+</html>

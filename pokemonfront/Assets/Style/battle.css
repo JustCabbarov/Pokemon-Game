@@ -1,0 +1,188 @@
+    body {
+        margin: 0;
+        padding: 0;
+        background: url('../images/desert.gif') no-repeat center center fixed;
+        background-size: cover;
+        font-family: 'Press Start 2P', cursive;
+        color: white;
+        text-align: center;
+    }
+
+    .navbar {
+        background-color: rgba(0, 0, 0, 0.7);
+        padding: 1rem 0;
+    }
+
+    .navbar ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar li a {
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.3s ease;
+    }
+
+    .navbar li a:hover {
+        color: yellow;
+    }
+
+   .content {
+      margin-top: 4rem;
+      background-color: rgba(0, 0, 0, 0.6);
+      display: inline-block;
+      padding: 2rem;
+      border-radius: 10px;
+  }
+
+
+
+    #pokemonList {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 60px;
+        padding: 20px;
+        max-width: 900px;
+        /* 3 kart * 250px + boşluqlar üçün */
+        margin: 0 auto;
+        /* mərkəzləşdirmək üçün */
+    }
+
+
+
+    .card {
+        position: relative;
+        width: 250px;
+        height: 400px;
+
+        background-size: contain;
+        /* BURANI DƏYİŞDİK */
+        background-position: center;
+        background-repeat: no-repeat;
+
+        border: 4px solid #444;
+        box-shadow: 4px 4px 0 #222;
+        border-radius: 8px;
+        padding: 15px;
+        box-sizing: border-box;
+        color: #fff;
+        overflow: hidden;
+    }
+
+    .card h3 {
+        font-size: 16px;
+        margin-top: 200px;
+        text-align: center;
+        color: #fff;
+    }
+
+    .card p {
+        font-size: 9px;
+        margin: 12px 0;
+        text-align: center;
+    }
+
+    .info-box {
+        background-color: rgba(0, 0, 0, 0.6);
+        padding: 5px;
+        border-radius: 6px;
+        margin-top: 5px;
+    }
+
+    .stat-circle {
+        position: absolute;
+        width: 65px;
+        height: 40px;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 40px;
+        font-size: 12px;
+        font-weight: bold;
+        border: 2px solid #000;
+        box-shadow: inset 2px 2px #000;
+    }
+
+    .level {
+        top: 10px;
+        left: 10px;
+        background-color: #3498db;
+        /* blue */
+    }
+
+    .attack {
+        bottom: 10px;
+        right: 10px;
+        background-color: #e74c3c;
+        /* red */
+    }
+
+    .hp {
+        bottom: 10px;
+        left: 10px;
+        background-color: #f1c40f;
+        /* yellow */
+        color: #000;
+    }
+    
+    .hit {
+  background-color: rgb(94, 8, 8); 
+  transition: background-color 0.3s ease;
+}
+
+#winOverlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.6); 
+  backdrop-filter: blur(5px);
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+#winOverlay.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#winOverlay p {
+  color: #fff;
+  font-size: 4rem;
+  font-weight: 900;
+  text-align: center;
+  margin: 0 20px;
+  text-shadow: 0 0 10px rgba(0,0,0,0.7);
+}
+
+   #startBattleBtn {
+      margin-top: 12px;
+      display: none;
+      padding: 10px 15px;
+      font-family: 'Press Start 2P', cursive;
+      font-size: 9px;
+      color: #3B2F2F;
+      background-color: #FFD700;
+      border: 2px solid #3B2F2F;
+      border-radius: 4px;
+      cursor: pointer;
+      box-shadow: 2px 2px 0 #7F5539;
+      transition: transform 0.1s ease, background-color 0.3s ease;
+  }
+
+  #startBattleBtn:hover {
+      background-color: #fff176;
+      transform: scale(1.05);
+  }

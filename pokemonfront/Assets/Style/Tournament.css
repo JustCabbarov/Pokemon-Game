@@ -1,0 +1,190 @@
+  body {
+      margin: 0;
+      padding: 0;
+      background: url('../images/desert.gif') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Press Start 2P', cursive;
+      color: white;
+      text-align: center;
+  }
+
+  .navbar {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 1rem 0;
+  }
+
+  .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+  }
+
+  .navbar li a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s ease;
+  }
+
+  .navbar li a:hover {
+      color: yellow;
+  }
+
+  .content {
+      margin-top: 4rem;
+      background-color: rgba(0, 0, 0, 0.6);
+      display: inline-block;
+      padding: 2rem;
+      border-radius: 10px;
+  }
+
+  .tournament-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      /* 3 sütun sabit */
+      gap: 30px;
+      padding: 40px;
+  }
+
+.tournament-card {
+    background-color: #D2B48C; /* Tan */
+    border: 3px solid #A67B5B; /* Raw Umber */
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+  .tournament-card h3 {
+      margin-top: 0;
+      color: #edebeb;
+  }
+
+  .difficulty {
+      font-weight: bold;
+      margin-top: 8px;
+  }
+
+  .difficulty.easy {
+      color: #32d33d;
+  }
+
+  .difficulty.hard {
+      color: #5e1a05;
+  }
+
+  .difficulty.extreme {
+      color: #5f1500;
+  }
+
+  .tournament-card.easy {
+      background-color: #A9B388 ;
+  }
+
+  .tournament-card.hard {
+      background-color: #C1440E ;
+  }
+
+  .tournament-card.extreme {
+      background-color: #2B1A19;
+  }
+
+
+  .icon {
+      width: 100px;
+      height: 80px;
+      background-size: cover;
+      background-position: center;
+      margin: 10px auto;
+  }
+
+  .start-date {
+      margin-top: 20px;
+      font-size: 12px;
+  }
+
+  .reward {
+    margin-top: 20px;
+      font-size: 13px;
+      font-weight: bold;
+  }
+
+  .join-button {
+      margin-top: 12px;
+      padding: 6px 10px;
+      font-family: 'Press Start 2P', cursive;
+      font-size: 9px;
+      color: #3B2F2F;
+      background-color: #FFD700;
+      border: 2px solid #3B2F2F;
+      border-radius: 4px;
+      cursor: pointer;
+      box-shadow: 2px 2px 0 #7F5539;
+      transition: transform 0.1s ease, background-color 0.3s ease;
+  }
+
+  .join-button:hover {
+      background-color: #fff176;
+      transform: scale(1.05);
+  }
+
+
+  .modal {
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0; width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: none; /* əvvəlcə gizlidir */
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: rgb(75, 62, 14);
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.pokemon-card {
+
+  margin: 8px 0;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.pokemon-card.selected {
+  border-color: blue;
+  background-color: #02325f;
+}
+
+#confirmSelection {
+  margin-top: 15px;
+  padding: 8px 16px;
+   margin-right: 140px;
+  cursor: pointer;
+  background-color: #e0f0ff;
+  color: black;
+}
+.modal-footer {
+    position: sticky;
+    bottom: -20px;
+    padding-bottom: 20px;
+   
+    background: #4B3E0E;
+    padding: 10px;
+    text-align: right;
+    border-top: 1px solid #ddd;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8" />
+    <title>Multiplayer Lobby (Sadə)</title>
+     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="./Assets/Style/Gym.css">
+    </head>
+    <body>
+      <nav class="navbar">
+        <ul>
+          <li><a href="./Tournament.html">Tournament</a></li>
+          <li><a href="./Gym.html">Gym</a></li>
+          <li><a href="./myPokemons.html">My Pokémons</a></li>
+          <li><a href="./FindPokemon.html">Find Pokémon</a></li>
+        </ul>
+      </nav>
+      <div id="roomsList"></div>
+      <button id="createRoomBtn">Yeni Otaq Yarat</button>
+      
+      <hr>
+      <h3>Döyüş Logları</h3>
+      <div id="battleLog" style="border:1px solid #ccc; padding:10px; max-height:300px; overflow:auto;"></div>
+      
+      <script src="./Assets/JS/Gym.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+</body>
+</html>

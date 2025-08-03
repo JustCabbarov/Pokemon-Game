@@ -1,0 +1,113 @@
+ body {
+
+     margin: 0;
+     padding: 0;
+     background: url('../images/desert.gif') no-repeat center center fixed;
+     background-size: cover;
+     font-family: 'Press Start 2P', cursive;
+     color: rgb(62, 61, 11);
+     text-align: center;
+ }
+
+ .navbar {
+     background-color: rgba(0, 0, 0, 0.7);
+     padding: 1rem 0;
+ }
+
+ .navbar ul {
+     list-style: none;
+     margin: 0;
+     padding: 0;
+     display: flex;
+     justify-content: center;
+     gap: 2rem;
+     flex-wrap: wrap;
+ }
+
+ .navbar li a {
+     color: white;
+     text-decoration: none;
+     font-size: 14px;
+     transition: color 0.3s ease;
+ }
+
+ .navbar li a:hover {
+     color: yellow;
+ }
+
+
+ #createRoomBtn {
+     margin-top: 12px;
+
+     padding: 18px 25px;
+     font-family: 'Press Start 2P', cursive;
+     font-size: 12px;
+     color: #3B2F2F;
+     background-color: #FFD700;
+     border: 2px solid #3B2F2F;
+     border-radius: 4px;
+     cursor: pointer;
+     box-shadow: 2px 2px 0 #7F5539;
+     transition: transform 0.1s ease, background-color 0.3s ease;
+ }
+
+ #startBattleBtn:hover {
+     background-color: #fff176;
+     transform: scale(1.05);
+ }
+
+
+ #roomsList {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+     gap: 20px;
+     padding: 20px;
+ }
+
+ .room-card {
+     background-color: #f5e6ca;
+     /* desert sand */
+     border: 2px solid #b48a60;
+     /* warm brown border */
+     border-radius: 16px;
+     padding: 20px;
+     box-shadow: 3px 3px 8px rgba(165, 121, 78, 0.3);
+     transition: transform 0.2s ease, box-shadow 0.2s ease;
+ }
+
+ .room-card:hover {
+     transform: translateY(-4px);
+     box-shadow: 5px 5px 12px rgba(165, 121, 78, 0.5);
+     background-color: #f0d9b5;
+     /* slightly deeper sand on hover */
+ }
+
+ .room-card h3 {
+     margin: 0 0 10px;
+     font-size: 1.2rem;
+     color: #7a4f29;
+     /* dark brown */
+ }
+
+ .room-card p {
+     margin: 0 0 16px;
+     color: #8b5e3c;
+     font-size: 0.95rem;
+ }
+
+ .join-button {
+     padding: 10px 16px;
+     background-color: #d27c2c;
+     /* desert orange */
+     color: white;
+     border: none;
+     border-radius: 8px;
+     cursor: pointer;
+     font-weight: bold;
+     font-size: 0.95rem;
+ }
+
+ .join-button:hover {
+     background-color: #b85f18;
+     /* darker orange on hover */
+ }

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="./Assets/Style/FindPokemon.css">
+    <title>Document</title>
+</head>
+<body>
+     <nav class="navbar">
+        <ul>
+            <li><a href="./Tournament.html">Tournament</a></li>
+            <li><a href="./Gym.html">Gym</a></li>
+            <li><a href="./myPokemons.html">My Pokémons</a></li>
+            <li><a href="./FindPokemon.html">Find Pokémon</a></li>
+        </ul>
+    </nav>
+
+
+<div id="winOverlay">
+  <p>Tebrikler, Qazandiniz!</p>
+</div>
+  <div id="pokemonList"></div>
+<button id="startBattleBtn">Find Wild Pokemon</button>
+
+<button id="selectPokemonBtn">Select Your Pokémon</button>
+
+
+
+<div id="pokemonModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h2>Choose Your Pokémon</h2>
+    <hr>
+   <div id="modalPokemonList"></div>
+
+    <div class="modal-footer">
+      <button id="confirmSelection" disabled>Confirm</button>
+    </div>
+  </div>
+</div>
+
+
+<script src="./Assets/JS/FindPokemon.js"></script>
+</body>
+</html>

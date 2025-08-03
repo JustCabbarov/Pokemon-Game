@@ -1,0 +1,14 @@
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\bin\Debug\net8.0\PokemonApi.Domain.deps.json
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\bin\Debug\net8.0\PokemonApi.Domain.runtimeconfig.json
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\bin\Debug\net8.0\PokemonApi.Domain.dll
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\bin\Debug\net8.0\PokemonApi.Domain.pdb
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\PokemonApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\PokemonApi.Domain.AssemblyInfoInputs.cache
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\PokemonApi.Domain.AssemblyInfo.cs
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\PokemonApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\PokemonApi.Domain.dll
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\refint\PokemonApi.Domain.dll
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\PokemonApi.Domain.pdb
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\PokemonApi.Domain.genruntimeconfig.cache
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\ref\PokemonApi.Domain.dll
+C:\Users\Huawei\Desktop\Pokemon Api\Domain\obj\Debug\net8.0\PokemonApi.Domain.sourcelink.json

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Main Menu</title>
+    <link rel="stylesheet" href="./Assets/Style/menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="./Tournament.html">Tournament</a></li>
+            <li><a href="./Gym.html">Gym</a></li>
+            <li><a href="./myPokemons.html">My Pokémons</a></li>
+            <li><a href="./FindPokemon.html">Find Pokémon</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h1>Welcome, Trainer!</h1>
+        <p>Select one of the Pokémon below to begin your journey.</p>
+    </div>
+
+    <div class="cards-container">
+        <div class="pokemon-card" data-id="1">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="Pikachu">
+            <h3>Pikachu</h3>
+            <p>Electric type Pokémon with shocking power!</p>
+            <button class="select-btn">Select</button>
+        </div>
+        <div class="pokemon-card" data-id="2">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png" alt="Charmander">
+            <h3>Charmander</h3>
+            <p>Fire type Pokémon with a fiery tail!</p>
+            <button class="select-btn">Select</button>
+        </div>
+        <div class="pokemon-card" data-id="3">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png" alt="Squirtle">
+            <h3>Squirtle</h3>
+            <p>Water type Pokémon that loves to splash!</p>
+            <button class="select-btn">Select</button>
+        </div>
+
+    </div>
+
+    <!-- Sayfanın hər yerini bloklayan overlay -->
+    <div id="blocker-overlay"></div>
+
+
+    <script src="./Assets/JS/main.js"></script>
+</body>
+
+</html>

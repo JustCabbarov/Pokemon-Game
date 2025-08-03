@@ -1,0 +1,16 @@
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\bin\Debug\net8.0\PokemonApi.Contracts.deps.json
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\bin\Debug\net8.0\PokemonApi.Contracts.dll
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\bin\Debug\net8.0\PokemonApi.Contracts.pdb
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\bin\Debug\net8.0\PokemonApi.Domain.dll
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\bin\Debug\net8.0\PokemonApi.Domain.pdb
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonApi.Contracts.csproj.AssemblyReference.cache
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonApi.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonApi.Contracts.AssemblyInfoInputs.cache
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonApi.Contracts.AssemblyInfo.cs
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonApi.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonA.F00618D4.Up2Date
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonApi.Contracts.dll
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\refint\PokemonApi.Contracts.dll
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonApi.Contracts.pdb
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\ref\PokemonApi.Contracts.dll
+C:\Users\Huawei\Desktop\Pokemon Api\PokemonApi.Contracts\obj\Debug\net8.0\PokemonApi.Contracts.sourcelink.json
